@@ -1,11 +1,11 @@
-title: Jan Fahr
+title: Jan Fahr1
 description: Persönliches Portfolio
-url: "https://DEIN-BENUTZERNAME.github.io"
-baseurl: ""
+url: "https://JAN-FAHR.github.io"
+baseurl: "Jan Fahr2"
 
 remote_theme: daviddarnes/alembic@main
 
 plugins:
   - jekyll-remote-theme
 
-author: Jan Fahr
+author: Jan Fahr3
