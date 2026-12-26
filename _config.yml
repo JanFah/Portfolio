@@ -7,5 +7,7 @@ remote_theme: daviddarnes/alembic@main
 
 plugins:
   - jekyll-remote-theme
+  - jekyll-seo-tag
+
 
 author: Jan Fahr3
