@@ -1,0 +1,11 @@
+title: Jan Fahr
+description: Persönliches Portfolio
+url: "https://DEIN-BENUTZERNAME.github.io"
+baseurl: ""
+
+remote_theme: daviddarnes/alembic@main
+
+plugins:
+  - jekyll-remote-theme
+
+author: Jan Fahr
